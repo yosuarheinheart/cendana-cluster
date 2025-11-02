@@ -1,0 +1,655 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background-color: #0077b6;
+    color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header .logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: #ffdd57;
+}
+
+.main-banner {
+    position: relative;
+    width: 100%;
+    height: 50vh;
+    background: url('img/homepage.jpg') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-banner .search-container {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.main-banner select, .main-banner button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.main-banner button {
+    background-color: #0077b6;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.main-banner button:hover {
+    background-color: #005f87;
+}
+
+.announcement-slider {
+    padding: 40px 10%;
+    background-color: #f4f4f4;
+}
+
+.announcement-slider h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #0077b6;
+}
+
+.swiper-slide {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.swiper-slide img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.swiper-slide h3 {
+    font-size: 1.5rem;
+    color: #0077b6;
+    margin-bottom: 10px;
+}
+
+/* Section untuk produk */
+.resident-section {
+    padding: 40px 10%;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.resident-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #0077b6;
+}
+
+/* Swiper container untuk produk */
+.product-slider {
+    width: 100%;
+    padding: 20px 0;
+}
+
+/* Kartu produk */
+.product-card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    padding: 20px;
+    transition: transform 0.3s;
+}
+
+.product-card img {
+    width: 100%;
+    max-height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    font-size: 1.2rem;
+    color: #0077b6;
+    margin: 10px 0;
+}
+
+.product-card p {
+    font-size: 1rem;
+    margin: 5px 0;
+}
+
+.product-card .product-price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #e74c3c;
+}
+
+/* Tombol navigasi Swiper */
+.swiper-button-next,
+.swiper-button-prev {
+    color: #0077b6;
+    width: 40px;
+    height: 40px;
+}
+
+.swiper-pagination-bullet {
+    background: #0077b6;
+}
+
+.swiper-pagination-bullet-active {
+    background: #e74c3c;
+}
+.resident-section {
+    margin: 50px auto;
+    text-align: center;
+}
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    max-width: 250px;
+    margin: auto;
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product-info {
+    margin-top: 10px;
+}
+
+.product-info h3 {
+    font-size: 1.2em;
+    margin: 5px 0;
+}
+
+.product-type {
+    font-size: 0.9em;
+    color: #777;
+}
+
+.product-price {
+    font-size: 1em;
+    color: #333;
+    font-weight: bold;
+}
+
+.btn-buy {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9em;
+}
+
+.btn-buy:hover {
+    background-color: #0056b3;
+}
+/* Reset and Base Styling */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+/* Header Styling */
+.header {
+    background: linear-gradient(45deg, #3f87a6, #ebf8e1, #f69d3c);
+    padding: 10px 20px;
+    color: white;
+    text-align: center;
+}
+
+.header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.header nav ul li {
+    margin: 0 15px;
+}
+
+.header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.header nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Main Content */
+.main-content {
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+.post-announcement {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.post-announcement h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Form Styling */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.form-group textarea {
+    resize: none;
+    height: 100px;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: #f44336;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #45a049;
+}
+
+.btn-secondary:hover {
+    background-color: #e53935;
+}
+
+/* Footer Styling */
+.footer {
+    background-color: #3f87a6;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer a {
+    color: #f69d3c;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+.search-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;  /* Adjust space between elements */
+    align-items: flex-start;  /* Align items to the left */
+    margin: 0 auto;  /* Center the form */
+    max-width: 500px;  /* Optional: set a max width */
+}
+
+.search-container label {
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;  /* Adjust label color */
+}
+
+.search-container select, .search-container button {
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;  /* Make selects and button full-width */
+    margin-top: 5px;  /* Adjust the top margin */
+}
+
+.search-container button {
+    background-color: #007BFF;  /* Blue background */
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.search-container button:hover {
+    background-color: #0056b3;  /* Darker blue on hover */
+}
+/* Modal Style */
+/* Modal Style */
+.modal {
+    display: none; /* Modal disembunyikan secara default */
+    position: fixed; /* Modal tetap di posisi tetap */
+    z-index: 1; /* Agar modal muncul di atas konten lainnya */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Semi-transparan background */
+    overflow: hidden; /* Menghindari scroll pada background */
+}
+
+/* Modal Content */
+.modal-content {
+    background-color: #fff;
+    margin: 50px auto; /* Agar modal tidak terlalu dekat dengan tepi */
+    padding: 20px;
+    border-radius: 8px; /* Sudut membulat */
+    width: 80%;
+    max-width: 900px; /* Agar modal tidak terlalu lebar */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3); /* Shadow untuk efek 3D */
+    overflow-y: auto; /* Konten modal bisa scroll jika diperlukan */
+}
+
+/* Close Button */
+.close {
+    color: #aaa;
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Kontainer Produk */
+#filteredProducts {
+    display: flex;
+    flex-wrap: wrap; /* Agar produk yang melampaui satu baris turun ke baris berikutnya */
+    justify-content: flex-start; /* Produk dimulai dari kiri */
+    gap: 20px; /* Memberikan jarak antar produk */
+}
+
+/* Setiap Card Produk */
+.product-card {
+    width: 250px; /* Ukuran tetap untuk card produk */
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #f9f9f9;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px); /* Efek hover sedikit mengangkat card */
+}
+
+.product-card img {
+    width: 100%; /* Gambar memenuhi lebar card */
+    height: 200px;
+    object-fit: cover; /* Gambar terpotong sesuai dengan dimensi */
+}
+
+.product-info {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-info h3 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.product-info .product-type {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.product-info .product-price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #e74c3c;
+}
+
+.btn-buy {
+    padding: 10px 15px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-buy:hover {
+    background-color: #2980b9;
+}
+.profile-icon {
+    width: 30px; /* Ukuran gambar profil */
+    height: 30px; /* Ukuran gambar profil */
+    border-radius: 50%; /* Membuat gambar menjadi bentuk lingkaran */
+}
+/* custom-style.css */
+/* custom-style.css */
+
+/* custom-sidebar-style.css */
+
+/* Reset styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #85b9d6;
+  }
+  
+  
+  
+  .profile {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+  .profile-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+  }
+  
+  .profile h2 {
+    font-size: 18px;
+    margin: 5px 0;
+  }
+  
+  .profile p {
+    font-size: 14px;
+    color: #bdc3c7;
+  }
+  
+  .nav-menu {
+    width: 100%;
+  }
+  
+  .nav-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .nav-menu li {
+    margin-bottom: 20px;
+  }
+  
+  .nav-menu a {
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+  }
+  
+  .nav-menu a:hover {
+    background-color: #34495e;
+    padding-left: 10px;
+    border-radius: 5px;
+  }
+  
+  .nav-menu .icon {
+    margin-right: 10px;
+    font-size: 18px;
+  }
+  
+  /* Main content */
+  .main-content {
+    margin-left: 250px;
+    padding: 20px;
+  }
+/* Reset dasar */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    background-color: #f4f7fc;
+}
+
+/* Styling untuk header */
+header {
+    background-color: #2e3b4e;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 24px;
+    position: fixed;
+    top: 0;
+    left: 220px; /* Menyesuaikan dengan lebar sidebar */
+    right: 0;
+    z-index: 1000; /* Pastikan header di atas konten lainnya */
+}
+
+/* Styling untuk footer */
+footer {
+    background-color: #2e3b4e;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    left: 220px; /* Sesuaikan dengan sidebar */
+    right: 0;
+}
+
+/* Styling untuk gambar profil */
+.profile-card {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 100%;
+    max-width: 500px; /* Batasi lebar konten */
+}
+
+.profile-card img {
+    width: 150px; /* Ukuran gambar profil */
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px; /* Memberikan ruang di bawah gambar */
+}
+
+.profile-card p {
+    font-size: 18px;
+    color: #333;
+}
+
+@media (max-width: 768px) {
+    .content {
+        margin-left: 0;
+    }
+    header, footer {
+        left: 0;
+        right: 0;
+    }
+}

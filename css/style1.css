@@ -1,0 +1,487 @@
+/* Header styles */
+header {
+    position: relative;
+    width: 100%;
+    height: 100px; /* Tinggi header */
+    color: white;
+    z-index: 10; /* Pastikan berada di atas elemen lain */
+}
+
+/* Membuat efek blur dengan pseudo-element */
+header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background-image: url('img/homepage.jpg'); /* Sama seperti main-banner */
+    background-size: cover;
+    background-position: center;
+    filter: blur(10px); /* Efek blur */
+    z-index: -1; /* Pastikan berada di bawah konten header */
+    opacity: 0.8; /* Transparansi untuk efek lebih halus */
+}
+
+/* Kontainer untuk teks dan navigasi */
+header .container {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    z-index: 1; /* Supaya di atas blur */
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    padding: 5px 10px;
+    font-weight: bold;
+    border-radius: 3px;
+    transition: background-color 0.3s ease;
+}
+
+header nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Main banner styles */
+.main-banner {
+    text-align: center;
+    padding: 150px 20px; /* Sesuaikan tinggi padding */
+    background-image: url('img/homepage.jpg'); /* Gambar yang sama seperti header */
+    background-size: cover;
+    background-position: center;
+    color: white;
+    position: relative;
+    z-index: 0; /* Di bawah header */
+}
+
+.main-banner h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.search-container {
+    display: inline-block;
+    text-align: left;
+    margin-top: 20px;
+}
+
+.search-container label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.search-container {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    display: inline-block;
+    border-radius: 10px;
+}
+
+.search-container select, .search-container button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    
+}
+
+
+.search-container button {
+    background-color: #2852c5;
+    color: white;
+    cursor: pointer;
+}
+
+.search-container button:hover {
+    background-color: hsl(219, 71%, 41%);
+}
+
+.swiper-container {
+    margin: 20px auto;
+    width: 90%;
+}
+
+.swiper-slide {
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+}
+
+.swiper-slide img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.product-info {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.product-info h3 {
+    margin: 0;
+    font-size: 1.2em;
+    font-weight: 600;
+}
+
+.product-info p {
+    margin: 5px 0;
+    font-size: 1em;
+}
+
+.btn-buy {
+    display: block;
+    margin: 10px auto;
+    padding: 10px 20px;
+    background-color: #255abd;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-buy:hover {
+    background-color: #45a049;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: 10% auto;
+    padding: 20px;
+    border-radius: 5px;
+    width: 80%;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #2748d8;
+    color: white;
+    margin-top: 20px;
+}
+
+
+    .modal { display: none; position: fixed; z-index: 1; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.4); }
+    .modal-content { background-color: #fefefe; margin: 15% auto; padding: 20px; width: 80%; }
+    .close { color: #aaa; float: right; font-size: 28px; font-weight: bold; }
+    .close:hover, .close:focus { color: black; cursor: pointer; }
+
+  /* Gaya untuk bagian slider */
+/* Gaya untuk bagian kartu */
+.resident-section {
+    padding: 20px;
+    text-align: center;
+    background-color: #f9f9f9;
+}
+
+.swiper-container {
+    padding: 20px;
+}
+
+.swiper-slide {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    max-width: 250px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.swiper-slide:hover {
+    transform: translateY(-5px);
+}
+.swiper-container {
+    width: 100%;
+    overflow: hidden;
+}
+
+.swiper-wrapper {
+    display: flex;
+}
+
+.swiper-slide {
+    flex: 0 0 auto; /* Prevent wrapping to new rows */
+    width: auto;
+    max-width: 25%; /* Max width for each slide - 4 slides per view */
+    box-sizing: border-box;
+    padding: 10px; /* Optional padding */
+}
+
+.product-card {
+    border: 1px solid #ccc; /* Card styling */
+    border-radius: 8px;
+    padding: 16px;
+    background-color: #fff;
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    height: auto;
+    max-height: 150px; /* Optional - adjust as needed */
+    object-fit: cover; /* Ensure image fits within card */
+}
+
+.btn-buy {
+    margin-top: 10px;
+    padding: 8px 12px;
+    background-color: #1513bb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-buy:hover {
+    background-color: #45a049;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .swiper-slide {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7fc;
+}
+
+/* Container for the dashboard */
+.dashboard-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* Header */
+.dashboard-header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dashboard-header .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.dashboard-header .user-info {
+    text-align: right;
+}
+
+.dashboard-header .logout-btn {
+    background-color: #ff4d4d;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.dashboard-header .logout-btn:hover {
+    background-color: #e60000;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #2f3b52;
+    width: 220px;
+    padding-top: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+}
+
+.sidebar nav ul {
+    list-style-type: none;
+}
+
+.sidebar nav ul li {
+    margin-bottom: 20px;
+}
+
+.sidebar nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 10px;
+    display: block;
+    transition: background-color 0.3s ease;
+}
+
+.sidebar nav ul li a:hover {
+    background-color: #455a74;
+}
+
+/* Main content */
+.main-content {
+    margin-left: 250px;
+    padding: 40px;
+    flex: 2;
+}
+
+.product-upload {
+    background-color: rgb(255, 255, 255);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.product-upload h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.product-upload label {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 5px;
+    display: block;
+}
+
+/* .product-upload input, .product-upload select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius:
+} */
+
+/* STYLE SALES REPORT */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 100%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Styling untuk tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #007BFF;
+    color: #fff;
+    font-size: 16px;
+}
+
+td {
+    background-color: #f9f9f9;
+}
+
+/* Menambahkan efek hover pada baris tabel */
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Styling untuk gambar produk */
+img {
+    border-radius: 5px;
+}
+
+/* Styling untuk footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+}
+
+/* Styling untuk kolom harga agar tampak seperti mata uang */
+.currency {
+    text-align: right;
+}
+
+/* Styling untuk table cell yang lebih sempit (seperti foto) */
+td img {
+    max-width: 50px;
+    max-height: 50px;
+    object-fit: cover;
+}
+
+/* Responsivitas untuk tampilan mobile */
+@media screen and (max-width: 768px) {
+    .container {
+        width: 95%;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}

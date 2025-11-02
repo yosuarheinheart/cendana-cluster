@@ -1,0 +1,193 @@
+/* Importing Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* Header Styling */
+header {
+    background: black;
+    background-size: cover;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    color: white;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    margin: 0;
+}
+
+header nav {
+    display: flex;
+    gap: 15px;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* Container Styling */
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+/* Form Styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form img {
+    width: 100%;
+    max-height: 300px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+form .button-group {
+    display: flex;
+    gap: 10px;
+}
+
+form button {
+    padding: 10px 15px;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form .replace {
+    background-color: blue;
+    color: white;
+}
+
+form .remove {
+    background-color: red;
+    color: white;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+form textarea {
+    resize: none;
+    height: 100px;
+}
+
+.upload-button button {
+    display: flex;
+    justify-content: center;
+    padding: 10px 40px;
+    color: white;
+    background-color: #28a745; /* Hijau */
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.upload-button button:hover {
+    background-color: #218838;
+}
+
+/* Footer Styling */
+footer {
+    background-color: black;
+    padding: 30px 0;
+    font-size: 14px;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+}
+
+footer .footer-content {
+    display: flex;
+    justify-content: space-around;
+    max-width: 800px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    text-align: left;
+}
+
+footer .footer-content div {
+    margin: 10px;
+}
+
+footer .footer-content h3 {
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+footer .footer-content p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+footer .footer-content a {
+    text-decoration: none;
+    color: #007bff;
+}
+
+footer .footer-content a:hover {
+    text-decoration: underline;
+}
+
+footer small {
+    color: #999;
+    display: block;
+    margin-top: 15px;
+}
+
+/* Responsive Styling */
+@media (max-width: 576px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    footer .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    footer .footer-content div {
+        margin-bottom: 10px;
+    }
+}
